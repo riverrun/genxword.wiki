@@ -4,7 +4,7 @@ It creates a crossword from a list of words and clues, or just words, in a text 
 
 [How to format the word list file](https://github.com/riverrun/genxword/wiki/Word-list-file)
 
-**Some examples**
+**Some examples of how to use genxword**
 
 * genxword word_list.txt n
 
@@ -17,3 +17,5 @@ This command uses the very_big_word_list.txt file to produce A4-sized pdf versio
 * genxword -a -o "Monty" python_words ls
 
 In this case, the '-a' option means that genxword is being run non-interactively. It is using the 'python_words' word list file, and it will produce letter-sized pdf versions of the empty grid and key, with clues, and svg versions of the empty grid and key, together with a text file containing the word bank and clues.
+
+For more information about all the options available, please consult the man page.
