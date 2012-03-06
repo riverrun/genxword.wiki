@@ -10,9 +10,9 @@ It creates a crossword from a list of words and clues, or just words, in a text 
 
 The above command uses the word_list.txt file to produce png versions of the empty grid and the key and a text file containing the word bank and clues.
 
-* genxword word_list.txt p
+* genxword -n 40 very_big_word_list.txt p
 
-This command uses the word_list.txt file to produce A4-sized pdf versions of the empty grid with the clues and the key with the clues.
+This command uses the very_big_word_list.txt file to produce A4-sized pdf versions of the empty grid with the clues and the key with the clues. The '-n' option allows you to decide how many words are used from your 'very big word list' file. The default is 50.
 
 * genxword -a -o "Monty" python_words ls
 
