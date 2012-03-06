@@ -16,6 +16,8 @@ This command uses the very_big_word_list.txt file to produce A4-sized pdf versio
 
 * genxword -a -o "Monty" python_words ls
 
-In this case, the '-a' option means that genxword is being run non-interactively. It is using the 'python_words' word list file, and it will produce letter-sized pdf versions of the empty grid and key, with clues, and svg versions of the empty grid and key, together with a text file containing the word bank and clues.
+In this case, the '-a' option means that genxword is being run non-interactively, and the '-o' option sets the name of the crossword, which in this case is 'Monty'. It is using the 'python_words' word list file, and it will produce letter-sized pdf versions of the empty grid and key, with clues, and svg versions of the empty grid and key, together with a text file containing the word bank and clues.
+
+In all of the examples above, the files are saved in the user's current working directory.
 
 For more information about all the options available, please consult the man page.
