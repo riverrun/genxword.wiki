@@ -2,7 +2,7 @@ The word list file can either contain words and clues, or just words. Each word 
 
 If the word list file contains words and clues, each word should be separated from the clue with a space.
 
-Example with words and clues:
+In the following example, the first word of each line is the **word**, and the rest of the line is the **clue**.
 
 * coconut A fruit that possibly migrates.
 
