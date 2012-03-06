@@ -12,7 +12,7 @@ The above command uses the word_list.txt file to produce png versions of the emp
 
 * genxword -n 40 very_big_word_list.txt p
 
-This command uses the very_big_word_list.txt file to produce A4-sized pdf versions of the empty grid with the clues and the key with the clues. The '-n' option allows you to decide how many words are used from your 'very big word list' file. The default is 50.
+This command uses the very_big_word_list.txt file to produce A4-sized pdf versions of the empty grid with the clues and the key with the clues. The '-n' option allows you to decide how many words are used from your 'very big word list' file, which can be several thousand words long. The default number is 50.
 
 * genxword -a -o "Monty" python_words ls
 
