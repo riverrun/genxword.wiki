@@ -2,7 +2,7 @@
 
 It creates a crossword from a list of words and clues, or just words, in a text file, and it outputs a crossword with clues in pdf format, and / or the crossword in png / svg format together with a text file containing the word bank and clues.
 
-[Word list file](https://github.com/riverrun/genxword/wiki/Word-list-file)
+[How to format the word list file](https://github.com/riverrun/genxword/wiki/Word-list-file)
 
 **Some examples**
 
