@@ -6,7 +6,7 @@ Genxword is a crossword generator written in Python. It creates a crossword from
 
 ### How to use genxword
 
-When you run genxword, you need to state what word list file is being used and what format you want the crossword saved as. In the following example, the word_list.txt file is being used, and the output will be png versions of the empty grid and the key and a text file containing the word bank and clues.
+When you run genxword, you need to state what word list file is being used and what format you want the crossword saved as. In the following example, the word_list.txt file is being used, and the output will be png versions (n) of the empty grid and the key and a text file containing the word bank and clues.
 
 * genxword word_list.txt n
 
