@@ -2,7 +2,7 @@ The word list file can either contain words and clues, or just words. Each word 
 
 If the word list file contains words and clues, each word should be separated from the clue with a space.
 
-In the following example, the first word of each line is the **word**, and the rest of the line is the **clue**.
+In the following example, the first word of each line (coconut, third and excalibur) is the **word**, and the rest of the line is the **clue**.
 
     coconut A fruit that possibly migrates.
     third 'The ______________ Test Match', a film by Pasolini.
