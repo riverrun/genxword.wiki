@@ -8,5 +8,5 @@ In the following example, the first word of each line (coconut, third and excali
     third 'The ______________ Test Match', a film by Pasolini.
     excalibur The sword that a moistened bint lobbed at Arthur.
 
-Some example word list files are in the **examples** directory. If you want to use a dictionary file,
+Some example word list files are in the [examples](https://github.com/riverrun/genxword/tree/master/examples) directory. If you want to use a dictionary file,
 you can use the [convert_dict.sh](https://github.com/riverrun/genxword/wiki/Convert-dictionary-file-script) script to make the text file compatible with genxword.
