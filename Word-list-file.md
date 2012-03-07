@@ -6,7 +6,6 @@ In the following example, the first word of each line is the **word**, and the r
 
     coconut A fruit that possibly migrates.
     third 'The ______________ Test Match', a film by Pasolini.
-
     excalibur The sword that a moistened bint lobbed at Arthur.
 
 Some example word list files are in the **examples** directory. If you want to use a dictionary file,
