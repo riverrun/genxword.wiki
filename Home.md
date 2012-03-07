@@ -8,7 +8,7 @@ When you run genxword, you need to state what [word list file](https://github.co
 
     genxword word_list.txt n
 
-You can save the crossword as an A4-sized pdf, letter-sized pdf, png, svg or any combination of these.
+You can save the crossword as an A4-sized pdf, letter-sized pdf, png image, svg image, or any combination of these.
 
 [Some examples of how to use genxword](https://github.com/riverrun/genxword/wiki/Example-usage)
 
