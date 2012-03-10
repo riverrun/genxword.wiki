@@ -6,7 +6,7 @@ The next command uses the very_big_word_list.txt file to produce A4-sized pdf ve
 
     genxword -n 40 very_big_word_list.txt p
 
-With the following command, the '-a' option means that genxword is being run non-interactively, and the '-o' option sets the name of the crossword, which in this case is 'Monty'. It is using the 'python_words' word list file, and it will produce letter-sized pdf versions (l) of the empty grid and key, with clues, and svg versions (s) of the empty grid and key, together with a text file containing the word bank and clues.
+With the following command, the '-a' option means that genxword is being run non-interactively, and the '-o' option sets the name of the crossword, which in this case is 'Monty'. It is using the 'python_words' word list file, and it will produce letter size pdf versions (l) of the empty grid and key, with clues, and svg versions (s) of the empty grid and key, together with a text file containing the word bank and clues.
 
     genxword -a -o "Monty" python_words ls
 
