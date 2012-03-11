@@ -2,7 +2,7 @@ The command below uses the word_list.txt file to produce png versions (n) of the
 
     genxword word_list.txt n
 
-The next command uses the very_big_word_list.txt file to produce A4-sized pdf versions (p) of the empty grid with the clues and the key with the clues. The '-n' option allows you to decide how many words are used from your 'very big word list' file, which can be several thousand words long. The default number is 50.
+The next command uses the very_big_word_list.txt file to produce A4 size pdf versions (p) of the empty grid with the clues and the key with the clues. The '-n' option allows you to decide how many words are used from your 'very big word list' file, which can be several thousand words long. The default number is 50.
 
     genxword -n 40 very_big_word_list.txt p
 
