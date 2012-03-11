@@ -2,7 +2,10 @@
 
 Genxword is a crossword generator written in Python. It creates a crossword from a list of words and clues, or just words, in a text file, and it outputs a crossword with clues in pdf format, and / or the crossword in png / svg format together with a text file containing the word bank and clues.
 
-[Some crosswords created by genxword](https://github.com/riverrun/genxword/tree/master/examples/output)
+### Example crosswords created by genxword
+
+* [pdf versions](https://github.com/riverrun/genxword/downloads)
+* [png versions and text files](https://github.com/riverrun/genxword/tree/master/examples/output)
 
 ### How to use genxword
 
@@ -12,6 +15,6 @@ When you run genxword, you need to state what [word list file](https://github.co
 
 You can save the crossword as an A4 size pdf (p), letter size pdf (l), png image (n), svg image (s), or any combination of these.
 
-[Some examples of how to use genxword](https://github.com/riverrun/genxword/wiki/Example-usage)
+[More examples of how to use genxword](https://github.com/riverrun/genxword/wiki/Example-usage)
 
 For more information about all the options available, please consult the man page.
