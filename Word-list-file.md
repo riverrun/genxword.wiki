@@ -1,4 +1,4 @@
-The word list file can either contain words and clues, or just words (you can write the clues, or just use the word bank, later). Each word and clue, or word, needs to be on a separate line.
+The word list file can either contain words and clues, or just words (you can write the clues later, or just use the word bank). Each word and clue, or word, needs to be on a separate line.
 
 If the word list file contains words and clues, each word should be separated from the clue with a space.
 
