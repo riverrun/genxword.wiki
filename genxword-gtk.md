@@ -2,9 +2,19 @@
 
 ## Use
 
-When opening genxword-gtk, it will show you the help page. You can then either create a new word list, by clicking on the **New** button, or open an existing word list, by clicking on the **Open** button. Then click on the **Execute** button to create the crossword. To recalculate the crossword with the same grid size, just click on the **Execute** button again. To increase the grid size and then recalculate the crossword, click on the **Redo** button. When you are happy with the crossword, click on the **Save** button to save it.
+* Create the word list
+    * click on the **New** button to write a new list OR
+    * click on the **Open** button to open an existing word list
+* Calculate the crossword
+    * click on the **Execute** button to create the crossword
+    * click on the **Execute** button again if you want to recalculate the crossword
+    * click on the **Redo** button to increase the grid size and then recalculate the crossword
+* Save the crossword
+    * when you are happy with the crossword, click the **Save** button to save it
 
 Before saving the crossword, you will need to decide which format you want it saved as, by clicking on the appropriate entry in the **Save options** menu, and write the name of the crossword in the box on the bottom row of the main window.
+
+[Keyboard shortcuts](https://github.com/riverrun/genxword/wiki/Keyboard-shortcuts)
 
 ## Dependencies
 
