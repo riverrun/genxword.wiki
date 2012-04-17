@@ -12,6 +12,8 @@ Ctrl + S    Save the crossword
 
 Ctrl + H    Display the help page
 
+Ctrl + Q    Quit the program
+
 ## Text editing
 
 Ctrl + A    Select all text
