@@ -1,0 +1,33 @@
+## General
+
+Ctrl + N    Create a new word list
+
+Ctrl + O    Open an existing word list
+
+Ctrl + G    Calculate the crossword or recalculate the crossword with the existing grid size
+
+Ctrl + R    Increase the grid size and recalculate the crossword
+
+Ctrl + S    Save the crossword
+
+Ctrl + H    Display the help page
+
+## Text editing
+
+Ctrl + A    Select all text
+
+Ctrl + C    Copy selected text
+
+Ctrl + V    Paste text
+
+Ctrl + X    Cut selected text
+
+## Menus
+
+Alt + W     Show the word list menu
+
+Alt + C     Show the crossword menu
+
+Alt + S     Show the save options menu
+
+Alt + H     Show the help menu
