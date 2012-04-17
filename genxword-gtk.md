@@ -1,4 +1,4 @@
-genxword-gtk is a version of genxword that uses a graphical user interface (gui).
+![genxword-gtk](https://github.com/riverrun/genxword/raw/master/icons/genxword-gtk.png) genxword-gtk is a version of genxword that uses a graphical user interface (gui).
 
 ## Use
 
