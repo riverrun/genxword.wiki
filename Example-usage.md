@@ -12,4 +12,6 @@ With the following command, the '-a' option means that genxword is being run non
 
 In all of the examples above, the files are saved in the user's current working directory.
 
+As you can see from the examples above, the -o option (to set the name) is not required. If you do not set this option, the name "Gumby" will be used.
+
 For more information about all the options available, please consult the man page.
