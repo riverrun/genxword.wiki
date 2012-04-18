@@ -5,6 +5,7 @@
 * Create the word list
     * click on the **New** button to write a new list OR
     * click on the **Open** button to open an existing word list
+    * [How to format the word list](https://github.com/riverrun/genxword/wiki/Word-list-file)
 * Calculate the crossword
     * click on the **Execute** button to create the crossword
     * click on the **Execute** button again if you want to recalculate the crossword
