@@ -15,6 +15,8 @@
 
 Before saving the crossword, you will need to decide which format you want it saved as, by clicking on the appropriate entry in the **Save options** menu, and write the name of the crossword in the box on the bottom row of the main window.
 
+Until you save the crossword, you can go back and edit the word list more by clicking on the **New** button, even after calculating the crossword or looking at the help page. When you save the crossword, the word list will also be saved, and then deleted from the memory.
+
 [Keyboard shortcuts](https://github.com/riverrun/genxword/wiki/Keyboard-shortcuts)
 
 ## Dependencies
