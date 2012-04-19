@@ -10,9 +10,9 @@ Ctrl + R    Increase the grid size and recalculate the crossword
 
 Ctrl + S    Save the crossword
 
-Ctrl + H    Display the help page
-
 Ctrl + Q    Quit the program
+
+F1    Display the help page
 
 ## Text editing
 
