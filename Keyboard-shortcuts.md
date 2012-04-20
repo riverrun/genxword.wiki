@@ -12,7 +12,7 @@ Ctrl + S    Save the crossword
 
 Ctrl + Q    Quit the program
 
-F1    Display the help page
+F1    Switch between the help page and the main view
 
 ## Text editing
 
