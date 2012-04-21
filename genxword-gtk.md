@@ -21,6 +21,11 @@ You can see the help page by clicking on F1. To create your crossword, though, y
 
 [Keyboard shortcuts](https://github.com/riverrun/genxword/wiki/Keyboard-shortcuts)
 
+## Example crosswords created by genxword
+
+* [pdf versions](https://github.com/riverrun/genxword/downloads)
+* [png versions and text files](https://github.com/riverrun/genxword/tree/master/examples/output)
+
 ## Dependencies
 
 In addition to python and python-cairo (pycairo), genxword-gtk also depends on python-gobject (pygobject or python-gi).
