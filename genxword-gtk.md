@@ -15,7 +15,9 @@
 
 Before saving the crossword, you will need to decide which format you want it saved as, by clicking on the appropriate entry in the **Save options** menu, and write the name of the crossword in the box on the bottom row of the main window.
 
-Until you save the crossword, you can go back and edit the word list more by clicking on the **New** button, even after calculating the crossword. When you save the crossword, the word list will also be saved, and then deleted from the memory.
+Until you save the crossword, you can go back and edit the word list more by clicking on the **New** button, even after calculating the crossword. When you save the crossword, the word list will also be saved.
+
+If you want to choose the grid size yourself, you need to enable that option in the **Crossword** menu, and then enter the number of rows and columns you want. Make sure you that you separate these with a comma. If you enable this option after calculating the crossword, you will need to go back to the **New** view first, before calculating it with your chosen grid size.
 
 You can see the help page by clicking on F1. To create your crossword, though, you will need to click on F1 again to go back to the main view.
 
