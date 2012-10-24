@@ -24,12 +24,14 @@ Ctrl + V    Paste text
 
 Ctrl + X    Cut selected text
 
+Ctrl + Z    Undo
+
+Ctrl + Shift + Z    Redo
+
 ## Menus
 
 Alt + W     Show the word list menu
 
 Alt + C     Show the crossword menu
-
-Alt + S     Show the save options menu
 
 Alt + H     Show the help menu
