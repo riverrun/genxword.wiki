@@ -19,7 +19,7 @@ Until you save the crossword, you can go back and edit the word list more by cli
 
 If you want to choose the grid size yourself, you need to enable that option in the **Crossword** menu, and then enter the number of rows and columns you want. Make sure you that you separate these with a comma. If you enable this option after calculating the crossword, you will need to go back to the **New word list** view first, before calculating it with your chosen grid size.
 
-You can see the help page by clicking on F1. To create your crossword, though, you will need to click on F1 again to go back to the main view.
+Clicking on F1 will open the help page in your web browser.
 
 [Keyboard shortcuts](https://github.com/riverrun/genxword/wiki/Keyboard-shortcuts)
 
