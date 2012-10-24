@@ -7,19 +7,18 @@
     * click on the **Open word list** button to open an existing word list
     * [How to format the word list](https://github.com/riverrun/genxword/wiki/Word-list-file)
 * Calculate the crossword
-    * click on the **Create crossword** button to create the crossword
-    * click on the **Create crossword** button again if you want to recalculate the crossword
+    * click on the **Calculate crossword** button to create the crossword
+    * click on the **Calculate crossword** button again if you want to recalculate the crossword
     * click on the **Recalculate** button to increase the grid size and then recalculate the crossword
+    * click on the **New word list** button to go back to the word list and edit it further 
 * Save the crossword
     * when you are happy with the crossword, click the **Save** button to save it
 
-Before saving the crossword, you will need to decide which format you want it saved as, by clicking on the appropriate entry in the **Save options** menu, and write the name of the crossword in the box on the bottom row of the main window.
+Before saving the crossword, you will need to decide which format you want it saved as, by clicking on the appropriate entry on the **Save the crossword as** bar, and write the name of the crossword in the box on the bottom row of the main window. When you save the crossword, the word list will also be saved.
 
-Until you save the crossword, you can go back and edit the word list more by clicking on the **New** button, even after calculating the crossword. When you save the crossword, the word list will also be saved.
+If you want to choose the grid size yourself, you need to enable that option in the **Crossword** menu, and then enter the number of rows and columns you want. Make sure you that you separate these with a comma. If you enable this option after calculating the crossword, you will need to go back to the word list, by clicking on the **New word list** button, before calculating it with your chosen grid size.
 
-If you want to choose the grid size yourself, you need to enable that option in the **Crossword** menu, and then enter the number of rows and columns you want. Make sure you that you separate these with a comma. If you enable this option after calculating the crossword, you will need to go back to the **New word list** view first, before calculating it with your chosen grid size.
-
-Clicking on F1 will open the help page in your web browser.
+Clicking on the **Help** button will open the help page in your web browser.
 
 [Keyboard shortcuts](https://github.com/riverrun/genxword/wiki/Keyboard-shortcuts)
 
@@ -34,4 +33,4 @@ In addition to python and python-cairo (pycairo), genxword-gtk also depends on p
 
 ## Python 3
 
-Genxword-gtk is fully compatible with Python 3.
+There is a Python 3 version called genxword3-gtk.
