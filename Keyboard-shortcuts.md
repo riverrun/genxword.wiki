@@ -1,6 +1,6 @@
 ## General
 
-Ctrl + N    Create a new word list
+Ctrl + N    Create a new word list or return to the latest word list
 
 Ctrl + O    Open an existing word list
 
@@ -12,7 +12,7 @@ Ctrl + S    Save the crossword
 
 Ctrl + Q    Quit the program
 
-F1    Switch between the help page and the main view
+F1    Open the help page in your web browser
 
 ## Text editing
 
