@@ -5,7 +5,7 @@ genxword-gtk is a version of genxword that uses a graphical user interface (gui)
 * Create the word list
     * click on the **New word list** button to write a new list OR
     * click on the **Open word list** button to open an existing word list
-    * [How to format the word list](https://github.com/riverrun/genxword/wiki/Word-list-file)
+    * [How to format the word list](https://github.com/riverrun/genxword/wiki/Word-list)
 * Calculate the crossword
     * click on the **Calculate crossword** button to create the crossword
     * click on the **Calculate crossword** button again if you want to recalculate the crossword
