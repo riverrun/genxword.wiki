@@ -1,5 +1,7 @@
 genxword-gtk is a version of genxword that uses a graphical user interface (gui).
 
+For more information about the command line version, go to the [home page of this wiki](https://github.com/riverrun/genxword/wiki)
+
 ## Use
 
 * Create the word list
@@ -29,7 +31,7 @@ Clicking on the **Help** button will open the help page in your web browser.
 
 ## Dependencies
 
-In addition to python and python-cairo (pycairo), genxword-gtk also depends on python-gobject (pygobject or python-gi).
+In addition to python and python-cairo (pycairo), genxword-gtk also depends on python-gobject (pygobject or python-gi) and gtksourceview3 (gir1.2-gtksource-3.0).
 
 ## Python 3
 
