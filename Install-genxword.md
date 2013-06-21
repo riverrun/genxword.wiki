@@ -19,7 +19,7 @@ Or alternatively, to install the Python 3 version:
 > sudo apt-get install genxword3
 
 ### Archlinux
-There are PKGBUILDs available at <a href="https://aur.archlinux.org/packages.php?ID=53985">genxword-git</a> and <a href="https://aur.archlinux.org/packages.php?ID=58514">genxword3-git</a>.
+There are PKGBUILDs available at [genxword-git](https://aur.archlinux.org/packages.php?ID=53985) and [genxword3-git](https://aur.archlinux.org/packages.php?ID=58514).
 
 ### Other distros
 
