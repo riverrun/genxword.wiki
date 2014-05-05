@@ -8,7 +8,6 @@ There are two versions of this program, **genxword-gtk**, the GUI version, and *
 
 ### Example crosswords created by genxword
 
-* [pdf versions](https://github.com/riverrun/genxword/downloads)
 * [png versions and text files](https://github.com/riverrun/genxword/tree/master/examples/output)
 
 ### How to use genxword
