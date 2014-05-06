@@ -26,13 +26,8 @@ Clicking on the **Help** button will open the help page in your web browser.
 
 ## Example crosswords created by genxword
 
-* [pdf versions](https://github.com/riverrun/genxword/downloads)
 * [png versions and text files](https://github.com/riverrun/genxword/tree/master/examples/output)
 
 ## Dependencies
 
-In addition to python and python-cairo (pycairo), genxword-gtk also depends on python-gobject (pygobject or python-gi) and gtksourceview3 (gir1.2-gtksource-3.0).
-
-## Python 3
-
-There is a Python 3 version called genxword3-gtk.
+In addition to python and python-cairo (pycairo), genxword-gtk also depends on python-gobject (pygobject or python-gi) and gtksourceview3 (gir1.2-gtksource-3.0). To use this program with Python 3, you need to install the Python 3 versions of the above programs.
