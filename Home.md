@@ -12,7 +12,7 @@ There are two versions of this program, **genxword-gtk**, the GUI version, and *
 
 ### How to use genxword
 
-When you run genxword, you need to state what [word list file](https://github.com/riverrun/genxword/wiki/Word-list-file) is being used and what format you want the crossword saved as. In the following example, the word_list.txt file is being used, and the output will be png versions (n) of the empty grid and the key and a text file containing the word bank and clues. All of these files will have the name "Norwegian Blue" attached to them.
+When you run genxword, you need to state what [word list](https://github.com/riverrun/genxword/wiki/Word-list) file is being used and what format you want the crossword saved as. In the following example, the word_list.txt file is being used, and the output will be png versions (n) of the empty grid and the key and a text file containing the word bank and clues. All of these files will have the name "Norwegian Blue" attached to them.
 
     genxword -o "Norwegian Blue" word_list.txt n
 
